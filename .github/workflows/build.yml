@@ -18,7 +18,7 @@ jobs:
         with:
           gradle-version: "8.7"
       - name: Unzip project
-        run: unzip -q -o IPTVPlayer6.zip -d _src
+        run: unzip -q -o IPTVPlayer1.zip -d _src
       - name: Build debug APK
         run: cd _src/IPTVPlayer && gradle assembleDebug --no-daemon
       - name: Publish APK
